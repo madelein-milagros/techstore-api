@@ -1,0 +1,6 @@
+node_modules/
+.env
+pg_data/
+techstore-frontend/node_modules/
+dist/
+.DS_Store

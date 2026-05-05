@@ -1,0 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700&family=DM+Sans:wght@300;400;500&display=swap');
+
+:root {
+  --polar-1: #e9f2f9;
+  --polar-2: #b9d1ea;
+  --polar-3: #8cacc5;
+  --polar-4: #547aa8;
+  --polar-5: #2e3e5c;
+  --white: #ffffff;
+  --error: #e05c5c;
+  --success: #4caf82;
+  --text-dark: #1a2540;
+  --text-mid: #4a5e7a;
+  --text-light: #8a9bb5;
+  --shadow: 0 4px 24px rgba(46,62,92,0.10);
+  --radius: 14px;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: var(--polar-1);
+  color: var(--text-dark);
+  min-height: 100vh;
+}
+
+h1,h2,h3,h4 { font-family: 'Sora', sans-serif; }

@@ -1,0 +1,28 @@
+version: '3.8'
+services:
+  postgres:
+    image: postgres:15
+    environment:
+      POSTGRES_USER: admin
+      POSTGRES_PASSWORD: techstore2026
+      POSTGRES_DB: techstore_db
+    volumes:
+      - pg_data:/var/lib/postgresql/data
+      - ./src/config/init.sql:/docker-entrypoint-initdb.d/init.sql
+
+  api:
+    build: .
+    ports:
+      - "3000:3000"
+    environment:
+      DB_HOST: postgres
+      DB_PORT: 5432
+      DB_USER: admin
+      DB_PASSWORD: techstore2026
+      DB_NAME: techstore_db
+      JWT_SECRET: supersecret_techstore_2026
+    depends_on:
+      - postgres
+
+volumes:
+  pg_data:
