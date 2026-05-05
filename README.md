@@ -87,7 +87,7 @@ techstore-api/
 
 ### 1. Clonar el repositorio
 ```bash
-git clone https://github.com/tu-usuario/techstore-api.git
+git clone https://github.com/madelein-milagros/techstore-api.git
 cd techstore-api
 ```
 
